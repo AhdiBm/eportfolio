@@ -58,6 +58,20 @@
             transform: translateY(-4px);
             box-shadow: 0 12px 24px -8px rgba(0, 78, 124, 0.18);
         }
+        .photo-profil-cadre {
+            width: 100%;
+            max-width: 575px;
+            aspect-ratio: 575 / 714;
+            overflow: hidden;
+            border-radius: 16px;
+        }
+        .photo-profil-cadre img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 15%;
+            display: block;
+        }
     </style>
 </head>
 <body class="bg-canvasbg text-ink-primary font-sans antialiased selection:bg-petrol selection:text-white">
@@ -284,10 +298,10 @@
                     <!-- Colonne Droite (5 cols) : Cadre Photo Profil / Promotion avec prévisualisation locale -->
                     <div class="lg:col-span-5">
                         <div class="bg-canvasbg border border-slate-300 rounded-2xl p-4 shadow-sm">
-                            <div class="relative overflow-hidden rounded-xl bg-slate-200 aspect-[4/3] flex items-center justify-center">
-                                <!-- Image chargée depuis assets/photo-profil.jpg avec fallback élégant -->
+                            <div class="photo-profil-cadre relative bg-slate-200 flex items-center justify-center">
+                                <!-- Image chargée depuis assets/photo-profil.png avec fallback élégant -->
                                 <img id="profile-photo-preview"
-                                     src="assets/photo-profil.jpg"
+                                     src="assets/photo-profil.png"
                                      alt="Ahdi BEN MAAOUIA — Promotion Polytech Lyon"
                                      class="w-full h-full object-cover"
                                      onerror="this.style.display='none'; document.getElementById('photo-fallback').classList.remove('hidden');">
